@@ -37,7 +37,7 @@ class MainActivity : Activity() {
         coinLabel = TextView(this).apply { textSize=14f; typeface=Typeface.DEFAULT_BOLD; setTextColor(gold); gravity=Gravity.CENTER }
         header.addView(coinLabel)
         root.addView(header)
-        val scroll = ScrollView(this).apply { fillViewport = true }
+        val scroll = ScrollView(this).apply { setFillViewport(true) }
         body = LinearLayout(this).apply { orientation=LinearLayout.VERTICAL; setPadding(dp(16),dp(16),dp(16),dp(22)) }
         scroll.addView(body); root.addView(scroll,LinearLayout.LayoutParams(-1,0,1f))
         val nav=LinearLayout(this).apply { orientation=LinearLayout.HORIZONTAL; setPadding(dp(4),dp(8),dp(4),dp(8)); setBackgroundColor(Color.rgb(14,21,38)) }
